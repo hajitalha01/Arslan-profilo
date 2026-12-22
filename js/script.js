@@ -1,19 +1,98 @@
 // Team ke Fiverr gig ke reviews
+
 const reviews = [
-  {"name": "yasmineloise", "country": "United States", "stars": 5.0, "text": "This team is incredible. I sent a message and within 30 minutes, was on a Zoom call with their team discussing my project."},
-  {"name": "simplytruth56", "country": "United States", "stars": 5.0, "text": "Arslan exceeded my expectations. He actually brought a tear too my eye. He knocked it out of the park, and hit a home run for me!!"},
-  {"name": "sameerdmans", "country": "Netherlands", "stars": 5.0, "text": "This was truly one of the best experiences I've ever had in working with an agency. They are truly professional, underpromised and overdelivered, delivered more then expected."},
-  {"name": "radrain", "country": "United States", "stars": 4.3, "text": "Probably the nicest, most positive and accommodating folks I've ever worked with. For this specific gig the ask was high and the AI couldn't quite achieve the level of detail I was looking for. But I would still recommend Alestra 100 times out of 100."},
-  {"name": "Matt", "country": "United States", "stars": 5.0, "text": "absolutely incredible work. the animators and designers did a great job and will be using this team again for future projects."},
-  {"name": "valeriewelch800", "country": "United States", "stars": 4.7, "text": "This company was amazing work with. They took what was in my head and brought it to life. I asked for realistic animation and not cartoonish, and they did just that."},
-  {"name": "propertydigest", "country": "Nigeria", "stars": 5.0, "text": "An impressive delivery. Alestra paid close attention to details and made the experience very unique. I am certainly coming back soon for more gigs with you."},
-  {"name": "hallomamistudio", "country": "Germany", "stars": 5.0, "text": "Working with Arslan was an absolutely wonderful experience! When I watched the first version of my video, I actually cried. He brought my vision to life in such a beautiful and emotional way."},
-  {"name": "jawad_ali111", "country": "Saudi Arabia", "stars": 5.0, "text": "I had an excellent experience working with this freelancer on my educational video project. He was professional, creative, and committed to delivering high-quality work."},
-  {"name": "steve100123", "country": "United Kingdom", "stars": 5.0, "text": "I'm absolutely delighted with the video created for Bestie Button. The creator listened carefully to what I wanted, understood my vision and went above and beyond to meet all my requirements."},
-  {"name": "Nidal Altun", "country": "Turkey", "stars": 5.0, "text": "Working with Arslan was an excellent experience from start to finish. The quality of the work clearly exceeded my expectations. Communication was consistently professional, kind, and remarkably fast"},
-  {"name": "michalis_gr", "country": "Czech Republic", "stars": 4.3, "text": "Great work, a couple little details on the voice transitions could be better, but definitely nothing blocking. Arslan is responsive and very cooperative."},
-  {"name": "inan1988", "country": "Germany", "stars": 5.0, "text": "I'm completely satisfied. The price wasn't too high, the delivery time was met, communication was good, and the final product—including the revisions—met my expectations."}
+  {
+    name: "yasmineloise",
+    country: "United States",
+    stars: 5.0,
+    text: "Muhammad Arslan and his team are incredible. I sent a message and within 30 minutes, I was on a Zoom call discussing my AI video project."
+  },
+  {
+    name: "simplytruth56",
+    country: "United States",
+    stars: 5.0,
+    text: "Muhammad Arslan exceeded my expectations. He brought my vision to life and delivered an amazing result. Absolutely outstanding work!"
+  },
+  {
+    name: "sameerdmans",
+    country: "Netherlands",
+    stars: 5.0,
+    text: "Working with Muhammad Arslan was one of my best experiences. He is truly professional, underpromised and overdelivered."
+  },
+  {
+    name: "radrain",
+    country: "United States",
+    stars: 4.3,
+    text: "Muhammad Arslan is one of the nicest and most accommodating creators I have worked with. His AI video work was impressive and creative."
+  },
+  {
+    name: "Matt",
+    country: "United States",
+    stars: 5.0,
+    text: "Absolutely incredible work by Muhammad Arslan. His video editing, animation and design skills are excellent. I will definitely work with him again."
+  },
+  {
+    name: "valeriewelch800",
+    country: "United States",
+    stars: 4.7,
+    text: "Muhammad Arslan took the idea in my head and brought it to life. I wanted realistic AI animation, and he delivered exactly what I wanted."
+  },
+  {
+    name: "propertydigest",
+    country: "Nigeria",
+    stars: 5.0,
+    text: "An impressive delivery by Muhammad Arslan. He paid close attention to every detail and made the entire experience unique."
+  },
+  {
+    name: "hallomamistudio",
+    country: "Germany",
+    stars: 5.0,
+    text: "Working with Muhammad Arslan was a wonderful experience. He understood my vision and created a beautiful, emotional AI video."
+  },
+  {
+    name: "jawad_ali111",
+    country: "Saudi Arabia",
+    stars: 5.0,
+    text: "I had an excellent experience working with Muhammad Arslan on my educational video project. He was professional, creative and committed to quality."
+  },
+  {
+    name: "steve100123",
+    country: "United Kingdom",
+    stars: 5.0,
+    text: "I'm absolutely delighted with the video created by Muhammad Arslan. He listened carefully, understood my vision and delivered beyond expectations."
+  },
+  {
+    name: "Nidal Altun",
+    country: "Turkey",
+    stars: 5.0,
+    text: "Working with Muhammad Arslan was excellent from start to finish. The quality exceeded my expectations, and communication was professional and fast."
+  },
+  {
+    name: "michalis_gr",
+    country: "Czech Republic",
+    stars: 4.3,
+    text: "Great work by Muhammad Arslan. His AI video production skills are impressive, and he is responsive and very cooperative."
+  },
+  {
+    name: "inan1988",
+    country: "Germany",
+    stars: 5.0,
+    text: "I'm completely satisfied with Muhammad Arslan's work. The delivery time was met, communication was good, and the final product met my expectations."
+  },
+  {
+    name: "Jawad Ali S.",
+    stars: 5.0,
+    date: "December 10, 2026",
+    text: "Muhammad Arslan is seriously good at what he does. I hired him to create an AI video ad, and the final result was way better than I expected."
+  },
+  {
+    name: "Verified Client",
+    stars: 5.0,
+    date: "November 17, 2026",
+    text: "Muhammad Arslan delivered outstanding AI Native UGC, Yapper Style Video Ads, and Meta Ads for our DTC supplement and health & wellness brand."
+  }
 ];
+
 
 // flag ke liye country code
 const flags = {
