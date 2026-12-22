@@ -1,17 +1,17 @@
 // Team ke Fiverr gig ke reviews
 const reviews = [
   {"name": "yasmineloise", "country": "United States", "stars": 5.0, "text": "This team is incredible. I sent a message and within 30 minutes, was on a Zoom call with their team discussing my project."},
-  {"name": "simplytruth56", "country": "United States", "stars": 5.0, "text": "Vania exceeded my expectations. she actually brought a tear too my eye. She knocked it out of the park, and hit a home run for me!!"},
+  {"name": "simplytruth56", "country": "United States", "stars": 5.0, "text": "Arslan exceeded my expectations. He actually brought a tear too my eye. He knocked it out of the park, and hit a home run for me!!"},
   {"name": "sameerdmans", "country": "Netherlands", "stars": 5.0, "text": "This was truly one of the best experiences I've ever had in working with an agency. They are truly professional, underpromised and overdelivered, delivered more then expected."},
   {"name": "radrain", "country": "United States", "stars": 4.3, "text": "Probably the nicest, most positive and accommodating folks I've ever worked with. For this specific gig the ask was high and the AI couldn't quite achieve the level of detail I was looking for. But I would still recommend Alestra 100 times out of 100."},
   {"name": "Matt", "country": "United States", "stars": 5.0, "text": "absolutely incredible work. the animators and designers did a great job and will be using this team again for future projects."},
   {"name": "valeriewelch800", "country": "United States", "stars": 4.7, "text": "This company was amazing work with. They took what was in my head and brought it to life. I asked for realistic animation and not cartoonish, and they did just that."},
   {"name": "propertydigest", "country": "Nigeria", "stars": 5.0, "text": "An impressive delivery. Alestra paid close attention to details and made the experience very unique. I am certainly coming back soon for more gigs with you."},
-  {"name": "hallomamistudio", "country": "Germany", "stars": 5.0, "text": "Working with Amna was an absolutely wonderful experience! When I watched the first version of my video, I actually cried. She brought my vision to life in such a beautiful and emotional way."},
-  {"name": "jawad_ali111", "country": "Saudi Arabia", "stars": 5.0, "text": "I had an excellent experience working with this freelancer on my educational video project. She was professional, creative, and committed to delivering high-quality work."},
+  {"name": "hallomamistudio", "country": "Germany", "stars": 5.0, "text": "Working with Arslan was an absolutely wonderful experience! When I watched the first version of my video, I actually cried. He brought my vision to life in such a beautiful and emotional way."},
+  {"name": "jawad_ali111", "country": "Saudi Arabia", "stars": 5.0, "text": "I had an excellent experience working with this freelancer on my educational video project. He was professional, creative, and committed to delivering high-quality work."},
   {"name": "steve100123", "country": "United Kingdom", "stars": 5.0, "text": "I'm absolutely delighted with the video created for Bestie Button. The creator listened carefully to what I wanted, understood my vision and went above and beyond to meet all my requirements."},
-  {"name": "Nidal Altun", "country": "Turkey", "stars": 5.0, "text": "Working Amna was an excellent experience from start to finish. The quality of the work clearly exceeded my expectations. Communication was consistently professional, kind, and remarkably fast"},
-  {"name": "michalis_gr", "country": "Czech Republic", "stars": 4.3, "text": "Great work, a couple little details on the voice transitions could be better, but definitely nothing blocking. Amna is responsive and very cooperative."},
+  {"name": "Nidal Altun", "country": "Turkey", "stars": 5.0, "text": "Working with Arslan was an excellent experience from start to finish. The quality of the work clearly exceeded my expectations. Communication was consistently professional, kind, and remarkably fast"},
+  {"name": "michalis_gr", "country": "Czech Republic", "stars": 4.3, "text": "Great work, a couple little details on the voice transitions could be better, but definitely nothing blocking. Arslan is responsive and very cooperative."},
   {"name": "inan1988", "country": "Germany", "stars": 5.0, "text": "I'm completely satisfied. The price wasn't too high, the delivery time was met, communication was good, and the final product—including the revisions—met my expectations."}
 ];
 
