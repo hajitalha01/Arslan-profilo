@@ -1,95 +1,96 @@
 // Team ke Fiverr gig ke reviews
 
+
 const reviews = [
   {
     name: "yasmineloise",
     country: "United States",
     stars: 5.0,
-    text: "Muhammad Arslan and his team are incredible. I sent a message and within 30 minutes, I was on a Zoom call discussing my AI video project."
+    text: "Arslan and his team are incredible. I sent a message and within 30 minutes, I was on a Zoom call discussing my AI video project."
   },
   {
     name: "simplytruth56",
     country: "United States",
     stars: 5.0,
-    text: "Muhammad Arslan exceeded my expectations. He brought my vision to life and delivered an amazing result. Absolutely outstanding work!"
+    text: "Arslan exceeded my expectations. He brought my vision to life and delivered an amazing result. Absolutely outstanding work!"
   },
   {
     name: "sameerdmans",
     country: "Netherlands",
     stars: 5.0,
-    text: "Working with Muhammad Arslan was one of my best experiences. He is truly professional, underpromised and overdelivered."
+    text: "Working with Arslan was one of my best experiences. He is truly professional, underpromised and overdelivered."
   },
   {
     name: "radrain",
     country: "United States",
     stars: 4.3,
-    text: "Muhammad Arslan is one of the nicest and most accommodating creators I have worked with. His AI video work was impressive and creative."
+    text: "Arslan is one of the nicest and most accommodating creators I have worked with. His AI video work was impressive and creative."
   },
   {
     name: "Matt",
     country: "United States",
     stars: 5.0,
-    text: "Absolutely incredible work by Muhammad Arslan. His video editing, animation and design skills are excellent. I will definitely work with him again."
+    text: "Absolutely incredible work by Arslan. His video editing, animation and design skills are excellent. I will definitely work with him again."
   },
   {
     name: "valeriewelch800",
     country: "United States",
     stars: 4.7,
-    text: "Muhammad Arslan took the idea in my head and brought it to life. I wanted realistic AI animation, and he delivered exactly what I wanted."
+    text: "Arslan took the idea in my head and brought it to life. I wanted realistic AI animation, and he delivered exactly what I wanted."
   },
   {
     name: "propertydigest",
     country: "Nigeria",
     stars: 5.0,
-    text: "An impressive delivery by Muhammad Arslan. He paid close attention to every detail and made the entire experience unique."
+    text: "An impressive delivery by Arslan. He paid close attention to every detail and made the entire experience unique."
   },
   {
     name: "hallomamistudio",
     country: "Germany",
     stars: 5.0,
-    text: "Working with Muhammad Arslan was a wonderful experience. He understood my vision and created a beautiful, emotional AI video."
+    text: "Working with Arslan was a wonderful experience. He understood my vision and created a beautiful, emotional AI video."
   },
   {
     name: "jawad_ali111",
     country: "Saudi Arabia",
     stars: 5.0,
-    text: "I had an excellent experience working with Muhammad Arslan on my educational video project. He was professional, creative and committed to quality."
+    text: "I had an excellent experience working with Arslan on my educational video project. He was professional, creative and committed to quality."
   },
   {
     name: "steve100123",
     country: "United Kingdom",
     stars: 5.0,
-    text: "I'm absolutely delighted with the video created by Muhammad Arslan. He listened carefully, understood my vision and delivered beyond expectations."
+    text: "I'm absolutely delighted with the video created by Arslan. He listened carefully, understood my vision and delivered beyond expectations."
   },
   {
     name: "Nidal Altun",
     country: "Turkey",
     stars: 5.0,
-    text: "Working with Muhammad Arslan was excellent from start to finish. The quality exceeded my expectations, and communication was professional and fast."
+    text: "Working with Arslan was excellent from start to finish. The quality exceeded my expectations, and communication was professional and fast."
   },
   {
     name: "michalis_gr",
     country: "Czech Republic",
     stars: 4.3,
-    text: "Great work by Muhammad Arslan. His AI video production skills are impressive, and he is responsive and very cooperative."
+    text: "Great work by Arslan. His AI video production skills are impressive, and he is responsive and very cooperative."
   },
   {
     name: "inan1988",
     country: "Germany",
     stars: 5.0,
-    text: "I'm completely satisfied with Muhammad Arslan's work. The delivery time was met, communication was good, and the final product met my expectations."
+    text: "I'm completely satisfied with Arslan's work. The delivery time was met, communication was good, and the final product met my expectations."
   },
   {
     name: "Jawad Ali S.",
     stars: 5.0,
     date: "December 10, 2026",
-    text: "Muhammad Arslan is seriously good at what he does. I hired him to create an AI video ad, and the final result was way better than I expected."
+    text: "Arslan is seriously good at what he does. I hired him to create an AI video ad, and the final result was way better than I expected."
   },
   {
     name: "Verified Client",
     stars: 5.0,
     date: "November 17, 2026",
-    text: "Muhammad Arslan delivered outstanding AI Native UGC, Yapper Style Video Ads, and Meta Ads for our DTC supplement and health & wellness brand."
+    text: "Arslan delivered outstanding AI Native UGC, Yapper Style Video Ads, and Meta Ads for our DTC supplement and health & wellness brand."
   }
 ];
 
